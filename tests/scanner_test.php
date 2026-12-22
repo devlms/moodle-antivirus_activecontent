@@ -16,6 +16,7 @@
 
 namespace antivirus_activecontent;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\antivirus_activecontent\scanner::class)]
 /**
  * Tests for the active content scanner.
  *
